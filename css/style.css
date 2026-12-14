@@ -1,0 +1,146 @@
+
+/* AI-assisted (ChatGPT), checked by me */
+
+/* Basic colors for the website */
+:root {
+    --green: #2E7D32;
+    --cream: #FFF8E1;
+    --text: #1B1B1B;
+}
+
+/* Apply basic styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--cream);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--green);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+}
+
+#about {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+/* Search and category filters */
+#search-input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+/* Product grid - mobile first */
+#product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+article img {
+    width: 100%;
+    height: auto;
+}
+
+/* Buttons */
+button {
+    background-color: var(--green);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Tablet: 2 columns */
+@media (min-width: 600px) {
+    #product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: 4 columns */
+@media (min-width: 1024px) {
+    #product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Footer */
+footer {
+    background-color: var(--green);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* AI-assisted (ChatGPT), checked by me */
+
+/* Improve headings */
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+#about h2 {
+    color: var(--green);
+    font-size: 28px;
+}
+
+/* Improve product cards */
+article {
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+    color: var(--green);
+}
+
+/* Improve button appearance */
+button:hover {
+    background-color: #1B5E20;
+}
+
+/* Improve navigation */
+nav {
+    margin: 15px 0;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Keyboard focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #F9A825;
+    outline-offset: 3px;
+}
