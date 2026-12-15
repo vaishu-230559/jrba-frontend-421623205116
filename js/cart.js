@@ -20,10 +20,14 @@ function addToCart(product) {
 
 function removeFromCart(id) {
     const index = cart.findIndex(item => item.id === id);
-     if (index !== -1) {
+
+    if (index !== -1) {
         cart.splice(index, 1);
     }
+
+    renderCart();
 }
+
 
 function getCartTotal() {
     let total = 0;
@@ -36,7 +40,8 @@ function getCartTotal() {
 }
 
 function renderCart() {
-    document.getElementById("cart-count").textContent = cart.length;
+    document.getElementById("cart-count").textContent =
+        cart.reduce((sum, item) => sum + item.qty, 0);
     document.getElementById("cart-total").textContent =
         "₹" + getCartTotal().toFixed(2);
 }
